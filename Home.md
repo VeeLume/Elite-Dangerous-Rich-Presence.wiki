@@ -1,5 +1,6 @@
 Welcome to the Elite-Dangerous-Rich-Presence wiki!
 
+![]()
 The config.ini is inside the main folder. Following options are available:  
 
 [path]  
