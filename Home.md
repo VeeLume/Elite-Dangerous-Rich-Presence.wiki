@@ -1,6 +1,6 @@
 Welcome to the Elite-Dangerous-Rich-Presence wiki!
 
-![]()
+![](https://github.com/Lasa2/Elite-Dangerous-Rich-Presence/blob/rework/wiki/Rich-Presence.jpg)
 The config.ini is inside the main folder. Following options are available:  
 
 [path]  
