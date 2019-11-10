@@ -27,7 +27,7 @@ Displays a image of your current ship(or the gamelogo if your in a SRV).
 **[rungame]**  
 **path: C:/SteamLibrary/steamapps/common/Elite Dangerous/EDLaunch.exe**  
 Insert you own path to the EDLaunch.exe or to steam to start ED with the args(It takes literally any exe).  
-Default Steam path: C:/Program Files (x86)/Steam/Steam.exe
+Default Steam path: C:/Program Files (x86)/Steam/Steam.exe  
 **args:**  
 Defaults to nothing, if you set the path to steam insert -applaunch 359320 /EDH to launch ED:Horizon  
 **run: true**  
