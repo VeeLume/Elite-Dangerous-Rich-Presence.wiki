@@ -23,3 +23,8 @@ timeelapsed: true
 Shows the elapsed time since you started the App.  
 ship: true  
 Displays a image of your current ship(or the gamelogo if your in a SRV).  
+[rungame]  
+path: C:/SteamLibrary/steamapps/common/Elite Dangerous/EDLaunch.exe  
+Insert you own path to the EDLaunch.exe  
+run: true  
+Set to false if you want to disable the function.  
