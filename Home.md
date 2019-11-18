@@ -24,6 +24,8 @@ Shows the size of your mulicrew session. Sadly i cant track the size of the wing
 Shows the elapsed time since you started the App.  
 **ship: true**  
 Displays a image of your current ship(or the gamelogo if your in a SRV).  
+**shiptext: true**  
+Appends the current shipname(e.g. ASP Explorer) to the CMDR name.  
 **[rungame]**  
 **path: C:/SteamLibrary/steamapps/common/Elite Dangerous/EDLaunch.exe**  
 Insert you own path to the EDLaunch.exe or to steam to start ED with the args(It takes literally any exe). See this [issue](https://github.com/Lasa2/Elite-Dangerous-Rich-Presence/issues/6) to read more.  
