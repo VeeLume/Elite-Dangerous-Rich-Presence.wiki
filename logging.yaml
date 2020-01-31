@@ -10,7 +10,7 @@ handlers:
     formatter: simple
     stream: ext://sys.stdout
   file_debug:
-    class : logging.FileHandler
+    class: logging.FileHandler
     level: DEBUG
     formatter: simple
     filename: ed-rp.log
