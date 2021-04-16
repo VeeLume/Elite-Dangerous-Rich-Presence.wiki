@@ -1,3 +1,5 @@
+# **Outdated Info, this needs a rewrite**
+
 Welcome to the Elite-Dangerous-Rich-Presence wiki!
 
 ![](https://raw.githubusercontent.com/wiki/Lasa2/Elite-Dangerous-Rich-Presence/images/Rich-Presence.jpg)  
