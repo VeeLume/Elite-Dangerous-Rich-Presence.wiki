@@ -14,6 +14,6 @@
 
 ### For more information to the Auto Launch Feature see these issues:
 
-[Steam](https://github.com/Lasa2/Elite-Dangerous-Rich-Presence/issues/21)
+[Epic Games](https://github.com/Lasa2/Elite-Dangerous-Rich-Presence/issues/21)
 
-[Epic Games](https://github.com/Lasa2/Elite-Dangerous-Rich-Presence/issues/19)
+[Steam](https://github.com/Lasa2/Elite-Dangerous-Rich-Presence/issues/19)
